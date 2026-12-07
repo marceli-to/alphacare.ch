@@ -25,28 +25,28 @@
       <div class="md:col-span-4">
         <h3 class="font-black mb-32 mt-72 md:mt-0">Informieren</h3>
         <ul>
-          {{ nav:info_nav }}
+          {{ nav handle="info_nav" }}
             <li class="flex">
               {{ partial:icons/arrow-right class="mr-12 text-white" }}
               <a href="{{ url }}" title="{{ title }}" {{ if is_external }} target="_blank" {{ /if }} class="py-4">
                 {{ title }}
               </a>
             </li>
-          {{ /nav:info_nav }}
+          {{ /nav }}
         </ul>
       </div>
 
       <div class="md:col-span-4">
         <h3 class="font-black mb-32 mt-72 md:mt-0">Privatsphäre</h3>
         <ul>
-          {{ nav:privacy_nav }}
+          {{ nav handle="privacy_nav" }}
             <li class="flex">
               {{ partial:icons/arrow-right class="mr-12 text-white" }}
               <a href="{{ url }}" title="{{ title }}" {{ if is_external }} target="_blank" {{ /if }} class="py-4">
                 {{ title }}
               </a>
             </li>
-          {{ /nav:privacy_nav }}
+          {{ /nav }}
         </ul>
       </div>
 

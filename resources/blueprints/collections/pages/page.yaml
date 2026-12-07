@@ -148,6 +148,7 @@ tabs:
             field:
               type: slug
               localizable: true
+              validate: 'max:200'
           -
             handle: template
             field:
@@ -160,12 +161,3 @@ tabs:
               hide_partials: true
               blueprint: false
               folder: templates/content
-          -
-            handle: parent
-            field:
-              type: entries
-              collections:
-                - pages
-              max_items: 1
-              listable: false
-              localizable: true

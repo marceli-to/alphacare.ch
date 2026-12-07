@@ -161,6 +161,7 @@ tabs:
             field:
               type: slug
               localizable: true
+              validate: 'max:200'
               instructions: 'Generated automatically'
               instructions_position: below
               listable: hidden
@@ -170,13 +171,4 @@ tabs:
               show_regenerate: false
               hide_display: false
               display: Slug
-          -
-            handle: parent
-            field:
-              type: entries
-              collections:
-                - team
-              max_items: 1
-              listable: false
-              localizable: true
 title: Team
