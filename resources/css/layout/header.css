@@ -3,7 +3,7 @@ header.site-header {
 }
 
 header.site-header > div {
-  @apply bg-white container flex items-center justify-between min-h-[112px] lg:min-h-[128px];
+  @apply bg-white w-full max-w-[1200px] px-36 2xl:mx-auto 2xl:px-48 flex items-center justify-between min-h-[112px] lg:min-h-[128px];
 }
 
 header.site-header.is-hidden {

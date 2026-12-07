@@ -4,7 +4,7 @@ nav.site-menu {
 }
 
 nav.site-menu.is-open {
-  @apply lg:!h-auto opacity-100 z-50 pointer-events-auto;
+  @apply lg:h-auto! opacity-100 z-50 pointer-events-auto;
   height: calc(100vh - 112px);
 }
 

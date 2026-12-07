@@ -3,7 +3,7 @@
 }
 
 .collapsibles + .collapsibles {
-  @apply !pt-0;
+  @apply pt-0!;
 }
 
 ::-webkit-details-marker {
@@ -11,11 +11,11 @@
 }
 
 summary {
-  @apply outline-none
+  @apply outline-hidden
 }
 
 details p {
-  @apply !mb-10;
+  @apply mb-10!;
 }
 
 details .open {
@@ -24,7 +24,7 @@ details .open {
 
 details[open] h3,
 details[open] svg {
-  @apply !text-azure;
+  @apply text-azure!;
 }
 
 details[open] .close {

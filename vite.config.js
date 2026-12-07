@@ -1,19 +1,27 @@
-// vite.config.js
 import { defineConfig } from 'vite';
+import { fileURLToPath, URL } from 'node:url';
 import laravel from 'laravel-vite-plugin';
-import vue from '@vitejs/plugin-vue';
-const path = require('path');
+import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  resolve:{
-    alias:{
-      '@' : path.resolve(__dirname, './resources/js/')
-    },
-  },
-  plugins: [
-    vue(),
-    laravel([
-      'resources/js/app.js',
-    ]),
-  ],
+	plugins: [
+		laravel({
+			input: ['resources/js/app.js'],
+			refresh: true,
+		}),
+		tailwindcss(),
+	],
+	resolve: {
+		alias: {
+			'@': fileURLToPath(new URL('./resources/js', import.meta.url)),
+		},
+	},
+	server: {
+		watch: {
+			ignored: [
+				'**/storage/framework/views/**',
+				'**/storage/statamic/**',
+			],
+		},
+	},
 });

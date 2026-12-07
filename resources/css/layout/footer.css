@@ -3,7 +3,7 @@ footer.site-footer {
 }
 
 footer.site-footer > div {
-  @apply container;
+  @apply w-full max-w-[1200px] px-36 2xl:mx-auto 2xl:px-48;
 }
 
 footer.site-footer > div a {
