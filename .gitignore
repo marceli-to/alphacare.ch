@@ -21,3 +21,4 @@ INSTALL.txt
 /content
 /users
 /public/assets
+/.phpunit.cache
